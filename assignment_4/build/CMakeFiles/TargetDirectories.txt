@@ -1,0 +1,9 @@
+/home/manu/Scrivania/compilers-assignments/assignment_4/build/CMakeFiles/intrinsics_gen.dir
+/home/manu/Scrivania/compilers-assignments/assignment_4/build/CMakeFiles/omp_gen.dir
+/home/manu/Scrivania/compilers-assignments/assignment_4/build/CMakeFiles/acc_gen.dir
+/home/manu/Scrivania/compilers-assignments/assignment_4/build/CMakeFiles/ARMTargetParserTableGen.dir
+/home/manu/Scrivania/compilers-assignments/assignment_4/build/CMakeFiles/AArch64TargetParserTableGen.dir
+/home/manu/Scrivania/compilers-assignments/assignment_4/build/CMakeFiles/RISCVTargetParserTableGen.dir
+/home/manu/Scrivania/compilers-assignments/assignment_4/build/CMakeFiles/LoopFusion.dir
+/home/manu/Scrivania/compilers-assignments/assignment_4/build/CMakeFiles/edit_cache.dir
+/home/manu/Scrivania/compilers-assignments/assignment_4/build/CMakeFiles/rebuild_cache.dir
